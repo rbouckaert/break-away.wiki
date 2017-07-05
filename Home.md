@@ -1,5 +1,5 @@
 # Installing BREAK_AWAY
-Substitution Model Adequacy (BREAK_AWAY) is [BEAST2](http://beast2.org) package.
+BREAK_AWAY is [BEAST2](http://beast2.org) package.
 If you have not already done so, you can get BEAST 2 from [here](http://beast2.org).
 
 To install BREAK_AWAY, it is easiest to start BEAUti (a program that is part of BEAST), and select the menu File/Manage packages. A package manager dialog pops up, that looks something like this:
